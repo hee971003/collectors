@@ -1,5 +1,5 @@
 ---
-description: '이모지와 컨벤셔널 커밋 메시지로 잘 포맷된 커밋을 생성합니다'
+description: '커밋 메시지로 잘 포맷된 커밋을 생성합니다'
 allowed-tools:
   [
     'Bash(git add:*)',
@@ -12,7 +12,7 @@ allowed-tools:
 
 # Claude 명령어: Commit
 
-이모지와 컨벤셔널 커밋 메시지로 잘 포맷된 커밋을 생성합니다.
+커밋 메시지로 잘 포맷된 커밋을 생성합니다.
 
 ## 사용법
 
@@ -25,7 +25,7 @@ allowed-tools:
 1. 스테이지된 파일 확인, 스테이지된 파일이 있으면 해당 파일만 커밋
 2. 여러 논리적 변경사항에 대한 diff 분석
 3. 필요시 분할 제안
-4. 이모지 컨벤셔널 포맷으로 커밋 생성
+4. 커밋 생성
 
 ## 커밋 포맷
 
@@ -48,10 +48,6 @@ allowed-tools:
 - 첫 줄 72자 미만
 - 원자적 커밋 (단일 목적)
 - 관련 없는 변경사항 분할
-
-## 이모지 맵
-
-✨ feat | 🐛 fix | 📝 docs | 💄 style | ♻️ refactor | ⚡ perf | ✅ test | 🔧 chore | 🚀 ci | 🚨 warnings | 🔒️ security | 🚚 move | 🏗️ architecture | ➕ add-dep | ➖ remove-dep | 🌱 seed | 🧑‍💻 dx | 🏷️ types | 👔 business | 🚸 ux | 🩹 minor-fix | 🥅 errors | 🔥 remove | 🎨 structure | 🚑️ hotfix | 🎉 init | 🔖 release | 🚧 wip | 💚 ci-fix | 📌 pin-deps | 👷 ci-build | 📈 analytics | ✏️ typos | ⏪️ revert | 📄 license | 💥 breaking | 🍱 assets | ♿️ accessibility | 💡 comments | 🗃️ db | 🔊 logs | 🔇 remove-logs | 🙈 gitignore | 📸 snapshots | ⚗️ experiment | 🚩 flags | 💫 animations | ⚰️ dead-code | 🦺 validation | ✈️ offline
 
 ## 분할 기준
 
